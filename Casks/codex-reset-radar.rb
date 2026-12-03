@@ -1,6 +1,6 @@
 cask "codex-reset-radar" do
-  version "0.11.0"
-  sha256 "fd034535e224f2d572caf725a24b4af5c49d24571c53e41df81bad42d891abfc"
+  version "0.12.0"
+  sha256 "62ab1ea124d2c577141907ddf70093f23b8da6c9090dce67e20ac0b9cd0a4f45"
 
   url "https://github.com/mpellicc/codex-reset-radar/releases/download/v#{version}/CodexResetRadar.zip"
   name "Codex Reset Radar"
